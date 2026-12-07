@@ -1,0 +1,8 @@
+netE
+Copyright 2026 XinYang1065897989
+
+This product includes software developed by the netE contributors.
+
+Statistical metric definitions inspired by:
+  - iperf3 (https://github.com/esnet/iperf), BSD-3-Clause License
+  - mtr (https://github.com/traviscross/mtr), GPL-2.0 License
