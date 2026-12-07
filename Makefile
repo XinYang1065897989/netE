@@ -14,7 +14,7 @@ CC:=g++ -D_LINUX_ -fpermissive
 # 
 C++FLAGS:=-Wall -Wextra
 # 调试
-C++FLAGS+=-g -O0 -DDEBUG
+C++FLAGS+=-O2
 # 自动依赖追踪
 C++FLAGS+=-MMD -MP
 # 在支持C++11的操作系统中,打开如下宏定义后,重新进行编译和投运
@@ -47,7 +47,9 @@ all:
 	@date
 	@echo $(DoubleSplit)
 
-GeneralObject=stringService.o timeService.o capabilityService.o epollService.o
+# 修改 GeneralObject 行，加入 util.o stats.o parameterAnalysis.o
+GeneralObject = stringService.o timeService.o capabilityService.o epollService.o util.o stats.o parameterAnalysis.o
+
 # .c.o .cxx.o:
 # 	$(CC) $(C++FLAGS) $(INCDIR) -c $<
 %.o:%.cxx
